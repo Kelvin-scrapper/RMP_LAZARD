@@ -1,0 +1,6 @@
+undetected-chromedriver
+selenium
+PyPDF2
+pandas
+openpyxl
+pycryptodome
